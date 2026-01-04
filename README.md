@@ -1,3 +1,5 @@
+Demo Link: https://samcurrexchange.netlify.app/
+
 💱 Currency Converter Web App
 
 This is a simple Currency Converter web application built using HTML, CSS, and JavaScript. It allows users to convert an amount from one currency to another using real-time exchange rates fetched from a public API. The application dynamically updates country flags and conversion results based on user selection.
